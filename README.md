@@ -21,4 +21,4 @@ Certifique-se de ter o [Node.js](https://nodejs.org/) instalado na sua máquina.
 
 1. Clone este repositório:
    ```bash
-   git clone [https://github.com/seu-usuario/notas-atletas.git](https://github.com/seu-usuario/notas-atletas.git)
+   git clone [https://github.com/marcosfmp1/notas-atletas](https://github.com/marcosfmp1/notas-atletas)
